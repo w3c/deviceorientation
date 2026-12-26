@@ -689,7 +689,8 @@ To perform the <dfn export>parse orientation data reading</dfn> algorithm, given
     1. Let |gamma| be the result of invoking [=get a property=] from |parameters| with "gamma".
     1. If |gamma| is not a {{Number}}, or its value is NaN, +∞, or −∞, return `undefined`.
     1. If |gamma| is not in the range [-90, 90), then return `undefined`.
-    1. Return a new [=ordered map=] «[ "alpha" → |alpha|, "beta" → |beta|, "gamma" → |gamma| ]».
+    1. Let |reading| be a new [=ordered map=] «[ "alpha" → |alpha|, "beta" → |beta|, "gamma" → |gamma| ]».
+    1. Return |reading|.
 
 Note: The return value is a [=ordered map=] to prevent a dependency on the [=sensor reading=] concept from the [[GENERIC-SENSOR]] specification. They should be interchangeable for the purposes of the algorithm above.
 
