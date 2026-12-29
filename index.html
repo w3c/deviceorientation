@@ -7,7 +7,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/W3C-ED" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://www.w3.org/TR/orientation-event/" rel="canonical">
-  <meta content="520506dfeba4b5bef97a29b0cccea2fbf4665ddc" name="revision">
+  <meta content="50c06f6d4c74511535ee14a353c3e868dc3c87e5" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -1900,7 +1900,9 @@ To perform the <dfn class="dfn-paneled" data-dfn-type="dfn" data-export id="pars
      <li data-md>
       <p>If <var>gamma</var> is not in the range [-90, 90), then return <code>undefined</code>.</p>
      <li data-md>
-      <p>Return a new <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#ordered-map" id="ref-for-ordered-map">ordered map</a> «[ "alpha" → <var>alpha</var>, "beta" → <var>beta</var>, "gamma" → <var>gamma</var> ]».</p>
+      <p>Let <var>reading</var> be a new <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#ordered-map" id="ref-for-ordered-map">ordered map</a> «[ "alpha" → <var>alpha</var>, "beta" → <var>beta</var>, "gamma" → <var>gamma</var> ]».</p>
+     <li data-md>
+      <p>Return <var>reading</var>.</p>
     </ol>
     <p class="note" role="note"><span class="marker">Note:</span> The return value is a <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#ordered-map" id="ref-for-ordered-map①">ordered map</a> to prevent a dependency on the <a data-link-type="dfn" href="https://w3c.github.io/sensors/#sensor-reading" id="ref-for-sensor-reading">sensor reading</a> concept from the <a data-link-type="biblio" href="#biblio-generic-sensor" title="Generic Sensor API">[GENERIC-SENSOR]</a> specification. They should be interchangeable for the purposes of the algorithm above.</p>
    </div>
