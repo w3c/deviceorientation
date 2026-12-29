@@ -5,9 +5,9 @@
   <title>Device Orientation and Motion</title>
   <meta content="ED" name="w3c-status">
   <link href="https://www.w3.org/StyleSheets/TR/2021/W3C-ED" rel="stylesheet">
-  <meta content="Bikeshed version 88d7408cd, updated Thu Dec 10 22:35:56 2026 +0000" name="generator">
+  <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://www.w3.org/TR/orientation-event/" rel="canonical">
-  <meta content="c04474f1173beb3a325c567bb6e8e7f21e94449b" name="revision">
+  <meta content="520506dfeba4b5bef97a29b0cccea2fbf4665ddc" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -934,7 +934,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
 </p>
    <h1 class="no-ref p-name" id="title">Device Orientation and Motion</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#ED">Editor’s Draft</a>,
-    <time class="dt-updated" datetime="2026-12-21">21 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-29">29 December 2026</time></p>
    <details open>
     <summary>More details about this document</summary>
     <div data-fill-with="spec-metadata">
@@ -1177,14 +1177,14 @@ A device in free-fall, with the screen horizontal and upmost, has an <code class
 };
 </pre>
    </div>
-   <div class="example" id="example-0b5d4fbc">
-    <a class="self-link" href="#example-0b5d4fbc"></a>
+   <div class="example" id="example-650704d0">
+    <a class="self-link" href="#example-650704d0"></a>
 A device is mounted in a vehicle, with the screen in a vertical plane, the top uppermost and facing the rear of the vehicle. The vehicle is travelling at speed v around a right-hand bend of radius r. The device records a positive x component for both <code class="idl"><a data-link-type="idl" href="#dom-devicemotionevent-acceleration" id="ref-for-dom-devicemotionevent-acceleration①">acceleration</a></code> and <code class="idl"><a data-link-type="idl" href="#dom-devicemotionevent-accelerationincludinggravity" id="ref-for-dom-devicemotionevent-accelerationincludinggravity②">accelerationIncludingGravity</a></code>. The device also records a negative value for <code class="idl"><a class="idl-code" data-link-type="attribute" href="#dom-devicemotionevent-rotationrate" id="ref-for-dom-devicemotionevent-rotationrate">rotationRate</a></code>.<code class="idl"><a data-link-type="idl" href="#dom-devicemotioneventrotationrate-gamma" id="ref-for-dom-devicemotioneventrotationrate-gamma">gamma</a></code>:
 
-<pre class="highlight lang-javascript" data-language="javascript">{
-  acceleration: {x: v^2/r, y: 0, z: 0},
-  accelerationIncludingGravity: {x: v^2/r, y: 9.8, z: 0},
-  rotationRate: {alpha: 0, beta: 0, gamma: -v/r*180/pi}
+<pre class="highlight lang-javascript" data-language="javascript">const motion = {
+  acceleration: {x: v ** 2 / r, y: 0, z: 0},
+  accelerationIncludingGravity: {x: v ** 2 / r, y: 9.8, z: 0},
+  rotationRate: {alpha: 0, beta: 0, gamma: -v / r * 180 / Math.PI}
 };
 </pre>
    </div>
