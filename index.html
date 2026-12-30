@@ -7,7 +7,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/W3C-ED" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://www.w3.org/TR/orientation-event/" rel="canonical">
-  <meta content="50c06f6d4c74511535ee14a353c3e868dc3c87e5" name="revision">
+  <meta content="3c22e09b405fb3beb99d1fc7baac7c5704de4484" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -934,7 +934,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
 </p>
    <h1 class="no-ref p-name" id="title">Device Orientation and Motion</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#ED">Editor’s Draft</a>,
-    <time class="dt-updated" datetime="2026-12-29">29 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-30">30 December 2026</time></p>
    <details open>
     <summary>More details about this document</summary>
     <div data-fill-with="spec-metadata">
@@ -1335,7 +1335,7 @@ The <dfn class="dfn-paneled idl-code" data-dfn-for="DeviceOrientationEvent" data
      <li data-md>
       <p>Let <var>permissions</var> be « <a class="idl-code" data-link-type="permission" href="#permissiondef-accelerometer" id="ref-for-permissiondef-accelerometer③">"accelerometer"</a>, <a class="idl-code" data-link-type="permission" href="#permissiondef-gyroscope" id="ref-for-permissiondef-gyroscope③">"gyroscope"</a> ».</p>
      <li data-md>
-      <p>If <var>absolute</var> is true, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#set-append" id="ref-for-set-append">append</a> <a class="idl-code" data-link-type="permission" href="#permissiondef-magnetometer" id="ref-for-permissiondef-magnetometer②">"magnetometer"</a> » to <var>permissions</var>.</p>
+      <p>If <var>absolute</var> is true, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list-append" id="ref-for-list-append">append</a> <a class="idl-code" data-link-type="permission" href="#permissiondef-magnetometer" id="ref-for-permissiondef-magnetometer②">"magnetometer"</a> to <var>permissions</var>.</p>
      <li data-md>
       <p>Run these steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel">in parallel</a>:</p>
       <ol>
@@ -1487,7 +1487,7 @@ Whenever a <a data-link-type="dfn" href="#significant-change-in-orientation" id=
        <li data-md>
         <p>Set <var>absolute</var> to true.</p>
        <li data-md>
-        <p><a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list-append" id="ref-for-list-append">Append</a> <a class="idl-code" data-link-type="permission" href="#permissiondef-magnetometer" id="ref-for-permissiondef-magnetometer④">"magnetometer"</a> to <var>features</var>.</p>
+        <p><a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list-append" id="ref-for-list-append①">Append</a> <a class="idl-code" data-link-type="permission" href="#permissiondef-magnetometer" id="ref-for-permissiondef-magnetometer④">"magnetometer"</a> to <var>features</var>.</p>
       </ol>
      <li data-md>
       <p><a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list-iterate" id="ref-for-list-iterate③">For each</a> <var>feature</var> of <var>features</var>:</p>
@@ -2496,8 +2496,7 @@ function getQuaternion( alpha, beta, gamma ) {
    <li>
     <a data-link-type="biblio">[INFRA]</a> defines the following terms:
     <ul>
-     <li><span class="dfn-paneled" id="53275e46">append <small>(for list)</small></span>
-     <li><span class="dfn-paneled" id="a3b18719">append <small>(for set)</small></span>
+     <li><span class="dfn-paneled" id="53275e46">append</span>
      <li><span class="dfn-paneled" id="a326add7">contain</span>
      <li><span class="dfn-paneled" id="8958b003">entry</span>
      <li><span class="dfn-paneled" id="16d07e10">for each</span>
@@ -3000,7 +2999,7 @@ let dfnPanelData = {
 "48438eb3": {"dfnID":"48438eb3","dfnText":"queue a global task","external":true,"refSections":[{"refs":[{"id":"ref-for-queue-a-global-task"},{"id":"ref-for-queue-a-global-task①"},{"id":"ref-for-queue-a-global-task②"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-queue-a-global-task③"},{"id":"ref-for-queue-a-global-task④"},{"id":"ref-for-queue-a-global-task⑤"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task"},
 "4b22be35": {"dfnID":"4b22be35","dfnText":"express permission","external":true,"refSections":[{"refs":[{"id":"ref-for-dfn-express-permission"}],"title":"7. Security and privacy considerations"}],"url":"https://w3c.github.io/permissions/#dfn-express-permission"},
 "4fa114dd": {"dfnID":"4fa114dd","dfnText":"virtual sensor type","external":true,"refSections":[{"refs":[{"id":"ref-for-virtual-sensor-type"}],"title":"9.1. Device Orientation Automation"}],"url":"https://w3c.github.io/sensors/#virtual-sensor-type"},
-"53275e46": {"dfnID":"53275e46","dfnText":"append (for list)","external":true,"refSections":[{"refs":[{"id":"ref-for-list-append"}],"title":"6.1. deviceorientation Event"}],"url":"https://infra.spec.whatwg.org/#list-append"},
+"53275e46": {"dfnID":"53275e46","dfnText":"append","external":true,"refSections":[{"refs":[{"id":"ref-for-list-append"},{"id":"ref-for-list-append①"}],"title":"6.1. deviceorientation Event"}],"url":"https://infra.spec.whatwg.org/#list-append"},
 "5372cca8": {"dfnID":"5372cca8","dfnText":"boolean","external":true,"refSections":[{"refs":[{"id":"ref-for-idl-boolean"},{"id":"ref-for-idl-boolean①"},{"id":"ref-for-idl-boolean②"},{"id":"ref-for-idl-boolean③"}],"title":"6.1. deviceorientation Event"}],"url":"https://webidl.spec.whatwg.org/#idl-boolean"},
 "56f81a8e": {"dfnID":"56f81a8e","dfnText":"new","external":true,"refSections":[{"refs":[{"id":"ref-for-new"},{"id":"ref-for-new①"},{"id":"ref-for-new②"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://webidl.spec.whatwg.org/#new"},
 "5991ccfb": {"dfnID":"5991ccfb","dfnText":"relevant realm","external":true,"refSections":[{"refs":[{"id":"ref-for-concept-relevant-realm"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-concept-relevant-realm①"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm"},
@@ -3034,7 +3033,6 @@ let dfnPanelData = {
 "9d386f55": {"dfnID":"9d386f55","dfnText":"event handler event type","external":true,"refSections":[{"refs":[{"id":"ref-for-event-handler-event-type"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-event-handler-event-type①"}],"title":"6.2. deviceorientationabsolute Event"},{"refs":[{"id":"ref-for-event-handler-event-type②"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://html.spec.whatwg.org/multipage/webappapis.html#event-handler-event-type"},
 "a326add7": {"dfnID":"a326add7","dfnText":"contain","external":true,"refSections":[{"refs":[{"id":"ref-for-map-exists"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-map-exists①"},{"id":"ref-for-map-exists②"},{"id":"ref-for-map-exists③"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://infra.spec.whatwg.org/#map-exists"},
 "a39108a8": {"dfnID":"a39108a8","dfnText":"at risk","external":true,"refSections":[{"refs":[{"id":"ref-for-at-risk"},{"id":"ref-for-at-risk①"}],"title":"Unnumbered Section"},{"refs":[{"id":"ref-for-at-risk②"}],"title":"4. Permissions"},{"refs":[{"id":"ref-for-at-risk③"}],"title":"6.2. deviceorientationabsolute Event"},{"refs":[{"id":"ref-for-at-risk④"}],"title":"9. Automation"}],"url":"https://www.w3.org/policies/process/#at-risk"},
-"a3b18719": {"dfnID":"a3b18719","dfnText":"append (for set)","external":true,"refSections":[{"refs":[{"id":"ref-for-set-append"}],"title":"6.1. deviceorientation Event"}],"url":"https://infra.spec.whatwg.org/#set-append"},
 "a50af6d2": {"dfnID":"a50af6d2","dfnText":"virtual sensor mapping","external":true,"refSections":[{"refs":[{"id":"ref-for-virtual-sensor-mapping"},{"id":"ref-for-virtual-sensor-mapping①"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-virtual-sensor-mapping②"},{"id":"ref-for-virtual-sensor-mapping③"},{"id":"ref-for-virtual-sensor-mapping④"},{"id":"ref-for-virtual-sensor-mapping⑤"},{"id":"ref-for-virtual-sensor-mapping⑥"},{"id":"ref-for-virtual-sensor-mapping⑦"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://w3c.github.io/sensors/#virtual-sensor-mapping"},
 "a6e67972": {"dfnID":"a6e67972","dfnText":"Object","external":true,"refSections":[{"refs":[{"id":"ref-for-sec-object-objects"}],"title":"9.1.1. Parse orientation reading data algorithm"}],"url":"https://tc39.es/ecma262/multipage/fundamental-objects.html#sec-object-objects"},
 "a72449dd": {"dfnID":"a72449dd","dfnText":"in parallel","external":true,"refSections":[{"refs":[{"id":"ref-for-in-parallel"},{"id":"ref-for-in-parallel①"}],"title":"6.1. deviceorientation Event"},{"refs":[{"id":"ref-for-in-parallel②"},{"id":"ref-for-in-parallel③"}],"title":"6.3.3. The DeviceMotionEvent interface"}],"url":"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel"},
@@ -4360,7 +4358,6 @@ let refsData = {
 "https://infra.spec.whatwg.org/#map-key": {"displayText":"key","export":true,"for_":["map"],"level":"1","normative":true,"shortname":"infra","spec":"infra","status":"current","text":"key","type":"dfn","url":"https://infra.spec.whatwg.org/#map-key"},
 "https://infra.spec.whatwg.org/#map-value": {"displayText":"value","export":true,"for_":["map"],"level":"1","normative":true,"shortname":"infra","spec":"infra","status":"current","text":"value","type":"dfn","url":"https://infra.spec.whatwg.org/#map-value"},
 "https://infra.spec.whatwg.org/#ordered-map": {"displayText":"ordered map","export":true,"for_":[],"level":"1","normative":true,"shortname":"infra","spec":"infra","status":"current","text":"ordered map","type":"dfn","url":"https://infra.spec.whatwg.org/#ordered-map"},
-"https://infra.spec.whatwg.org/#set-append": {"displayText":"append","export":true,"for_":["set"],"level":"1","normative":true,"shortname":"infra","spec":"infra","status":"current","text":"append","type":"dfn","url":"https://infra.spec.whatwg.org/#set-append"},
 "https://tc39.es/ecma262/multipage/fundamental-objects.html#sec-object-objects": {"displayText":"Object","export":true,"for_":[],"level":"1","normative":true,"shortname":"ecmascript","spec":"ecmascript","status":"current","text":"Object","type":"interface","url":"https://tc39.es/ecma262/multipage/fundamental-objects.html#sec-object-objects"},
 "https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-number-objects": {"displayText":"Number","export":true,"for_":[],"level":"1","normative":true,"shortname":"ecmascript","spec":"ecmascript","status":"current","text":"Number","type":"interface","url":"https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-number-objects"},
 "https://w3c.github.io/accelerometer/#device-coordinate-system": {"displayText":"device coordinate system","export":true,"for_":[],"level":"1","normative":true,"shortname":"accelerometer","spec":"accelerometer","status":"current","text":"device coordinate system","type":"dfn","url":"https://w3c.github.io/accelerometer/#device-coordinate-system"},
