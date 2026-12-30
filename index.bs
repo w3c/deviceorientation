@@ -312,7 +312,7 @@ The <dfn method for="DeviceOrientationEvent">requestPermission(|absolute|)</dfn>
 
          1. If the result of <a>requesting permission to use</a> |name| is not "{{PermissionState/granted}}":
              1. Set |permissionState| to "{{PermissionState/denied}}".
-             1. [=Break=].
+             1. [=iteration/break|Break=].
      1. [=Queue a global task=] on the [=device motion and orientation task source=] given |global| to [=resolve=] |promise| with |permissionState|.
  1. Return |promise|.
 
@@ -538,7 +538,7 @@ The <dfn method for="DeviceMotionEvent">requestPermission()</dfn> method steps a
 
          1. If the result of <a>requesting permission to use</a> |name| is not "{{PermissionState/granted}}":
              1. Set |permissionState| to "{{PermissionState/denied}}".
-             1. [=Break=].
+             1. [=iteration/break|Break=].
      1. [=Queue a global task=] on the [=device motion and orientation task source=] given |global| to [=resolve=] |result| with |permissionState|.
  1. Return |result|.
 
