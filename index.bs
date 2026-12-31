@@ -79,12 +79,12 @@ A user is holding the device in their hand, with the screen in a vertical plane 
 </div>
 
 <div class="example">
-A user facing a compass heading of alpha degrees is holding the device in their hand, with the screen in a vertical plane and the top of the screen pointing to their right. The orientation of the device is:
+A user facing a compass heading of h degrees is holding the device in their hand, with the screen in a vertical plane and the top of the screen pointing to their right. The orientation of the device is:
 <pre class="highlight lang-javascript">
 {
-  alpha: 270 - alpha,
-  beta: 0,
-  gamma: 90
+  alpha: (450 - h) % 360,
+  beta: -180,
+  gamma: -90
 };
 </pre>
 </div>
